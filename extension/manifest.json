@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Stop-ship: dropship detector",
-  "version": "0.1.0",
-  "description": "Check if the product on this page is dropshipped from AliExpress, Temu or similar, and find it cheaper.",
+  "version": "0.2.0",
+  "description": "Spots dropshipped listings on Depop as you scroll, and checks product pages on any shopping site.",
   "action": {
     "default_popup": "popup.html",
     "default_icon": "icons/icon128.png"
@@ -20,8 +20,7 @@
   "content_scripts": [
     {
       "matches": [
-        "https://www.depop.com/*",
-        "https://depop.com/*"
+        "https://*.depop.com/*"
       ],
       "js": [
         "depop.js"
@@ -30,5 +29,8 @@
         "depop.css"
       ]
     }
+  ],
+  "host_permissions": [
+    "https://*.depop.com/*"
   ]
 }
