@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Stop-ship: dropship detector",
+  "version": "0.1.0",
+  "description": "Check if the product on this page is dropshipped from AliExpress, Temu or similar, and find it cheaper.",
+  "action": { "default_popup": "popup.html", "default_icon": "icons/icon128.png" },
+  "icons": { "128": "icons/icon128.png" },
+  "permissions": ["activeTab", "scripting"]
+}

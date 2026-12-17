@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Stop-ship</h1>
+  <div id="item" class="item" hidden>
+    <img id="img" alt="">
+    <div>
+      <div id="title" class="title"></div>
+      <div id="price" class="muted"></div>
+    </div>
+  </div>
+  <p id="status" class="muted">Reading this page…</p>
+  <section id="result" hidden>
+    <div id="verdict" class="verdict"></div>
+    <ul id="reasons" class="reasons"></ul>
+    <h2>Cheaper matches</h2>
+    <p id="noMatches" class="muted" hidden>No matches found.</p>
+    <ul id="matches" class="matches"></ul>
+  </section>
+  <script src="api.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
